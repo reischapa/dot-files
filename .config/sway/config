@@ -1,0 +1,113 @@
+set $mod Mod4
+set $mod2 Mod1
+
+set $left h
+set $down j
+set $up k
+set $right l
+set $term c-terminal 
+
+set $monitor1 DP-1
+set $monitor2 DP-2
+
+set $bg /home/chapa/Pictures/background.jpg
+
+default_border pixel 2
+default_floating_border pixel 2
+
+output $monitor1 resolution 1920x1080@144Hz adaptive_sync on bg $bg fill position 0 0
+# output $monitor1 disable
+
+output $monitor2 disable
+# output $monitor2 resolution 3440x1400@144Hz adaptive_sync on bg $bg fill position 1920 0
+
+floating_modifier $mod normal
+
+include /etc/sway/config-vars.d/*
+
+seat * shortcuts_inhibitor disable 
+
+set $ws1 "0:A" 
+set $ws2 "1:S" 
+set $ws3 "2:D" 
+set $ws4 "3:F" 
+
+# Switch to workspace
+bindsym $mod+a workspace number 1 $ws1
+bindsym $mod+s workspace number 2 $ws2
+bindsym $mod+d workspace number 3 $ws3
+bindsym $mod+f workspace number 4 $ws4
+
+bindsym $mod+h focus left
+bindsym $mod+j focus down
+bindsym $mod+k focus up
+bindsym $mod+l focus right
+
+bindsym $mod+y resize shrink width 20 px or 5 ppt
+bindsym $mod+u resize grow height 20 px or 5 ppt
+bindsym $mod+i resize shrink height 20 px or 5 ppt
+bindsym $mod+o resize grow width 20 px or 5 ppt
+
+bindsym $mod+Shift+y move left 15 px
+bindsym $mod+Shift+u move down 15 px
+bindsym $mod+Shift+i move up 15 px
+bindsym $mod+Shift+o move right 15 px
+
+bindsym $mod+n move container to workspace number 1 $ws1
+bindsym $mod+m move container to workspace number 2 $ws2 
+bindsym $mod+comma move container to workspace number 3 $ws3
+bindsym $mod+period move container to workspace number 4 $ws4
+
+bindsym $mod+Shift+n move container to workspace number 1 $ws1,  workspace number 1 $ws1
+bindsym $mod+Shift+m move container to workspace number 2 $ws2, workspace number 2 $ws2
+bindsym $mod+Shift+comma move container to workspace number 3 $ws3, workspace number 3 $ws3
+bindsym $mod+Shift+period move container to workspace number 4 $ws4, workspace number 4 $ws4
+
+bindsym $mod+g scratchpad show
+bindsym $mod+shift+g move scratchpad
+
+bindsym $mod+t exec swaymsg split h && $term
+bindsym $mod+Shift+t exec swaymsg split v && $term
+
+bindsym $mod+w kill
+
+bindsym $mod+colon exec wmenu-run -l 8
+bindsym $mod+semicolon exec swaymsg split h && wmenu-run -l 8
+bindsym $mod+slash exec wmenu-window -l 8
+
+# Reload the configuration file
+bindsym $mod+p reload
+
+bindsym $mod2+Tab workspace back_and_forth
+
+bindsym $mod+r fullscreen
+
+bindsym $mod+Shift+space floating toggle
+bindsym $mod+space focus mode_toggle
+
+# Move focus to the parent container
+bindsym $mod+c focus child 
+bindsym $mod+v focus parent
+
+bindsym --locked $mod+0 exec pulsemixer --toggle-mute 
+bindsym --locked $mod+minus exec pulsemixer --change-volume -2
+bindsym --locked $mod+equal exec pulsemixer --change-volume +2
+
+bindsym --locked XF86AudioMute exec pulsemixer --toggle-mute 
+bindsym --locked XF86AudioLowerVolume exec pulsemixer --change-volume -2
+bindsym --locked XF86AudioRaiseVolume exec pulsemixer --change-volume +2
+
+## Special keys to adjust brightness via brightnessctl
+#bindsym --locked XF86MonBrightnessDown exec brightnessctl set 5%-
+#bindsym --locked XF86MonBrightnessUp exec brightnessctl set 5%+
+## Special key to take a screenshot with grim
+#
+#bindsym Print exec grim
+
+bar {
+  swaybar_command waybar
+}
+
+include /etc/sway/config.d/*
+
+exec_always focus workspace number 1 $ws1

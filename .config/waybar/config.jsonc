@@ -1,0 +1,142 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 18,
+  "spacing": 24,
+  "modules-left": [
+    "tray",
+    "memory",
+    "cpu",
+    "sway/workspaces",
+    "custom/network-interfaces"
+  ],
+  "modules-right": [
+    "backlight",
+    "pulseaudio",
+    "battery",
+    "clock"
+  ],
+  "tray": {
+    "icon-size": 16,
+    "spacing": 4,
+    "show-passive-items": true
+  },
+  "memory": {
+    "interval": 1,
+    "format": "RAM: {icon}",
+    "format-icons": [
+      "<span foreground='#222AD9'></span><span foreground='#444444'>▐▐▐▐▐▐▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐</span><span foreground='#444444'>▐▐▐▐▐▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐</span><span foreground='#444444'>▐▐▐▐▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐</span><span foreground='#444444'>▐▐▐▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐</span><span foreground='#444444'>▐▐▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐▐</span><span foreground='#444444'>▐▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐▐▐</span><span foreground='#444444'>▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐▐▐▐</span><span foreground='#444444'>▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐▐▐▐▐</span><span foreground='#444444'>▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐▐▐▐▐▐</span><span foreground='#444444'>▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐▐▐▐▐▐▐</span><span foreground='#444444'></span>"
+    ]
+  },
+  "cpu": {
+    "interval": 1,
+    "format": "CPU: {icon}",
+    "format-icons": [
+      "<span foreground='#222AD9'></span><span foreground='#444444'>▐▐▐▐▐▐▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐</span><span foreground='#444444'>▐▐▐▐▐▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐</span><span foreground='#444444'>▐▐▐▐▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐</span><span foreground='#444444'>▐▐▐▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐</span><span foreground='#444444'>▐▐▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐▐</span><span foreground='#444444'>▐▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐▐▐</span><span foreground='#444444'>▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐▐▐▐</span><span foreground='#444444'>▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐▐▐▐▐</span><span foreground='#444444'>▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐▐▐▐▐▐</span><span foreground='#444444'>▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐▐▐▐▐▐▐</span><span foreground='#444444'></span>"
+    ]
+  },
+  "sway/workspaces": {
+    "format": "{index}:{name}",
+    "current-only": true,
+    "all-outputs": true,
+    "disable-markup": true,
+    "disable-click": true,
+    "disable-scroll": true
+  },
+  "custom/network-interfaces": {
+    "exec": "exec c-active-network-interfaces",
+    "interval": 2,
+    "format": "Network: {}",
+    "escape": true,
+    "tooltip": false
+  },
+  "backlight": {
+    "device": "intel_backlight",
+    "format": "Backlight: {icon}",
+    "format-icons": [
+      "<span foreground='#222AD9'></span><span foreground='#444444'>▐▐▐▐▐▐▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐</span><span foreground='#444444'>▐▐▐▐▐▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐</span><span foreground='#444444'>▐▐▐▐▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐</span><span foreground='#444444'>▐▐▐▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐</span><span foreground='#444444'>▐▐▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐▐</span><span foreground='#444444'>▐▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐▐▐</span><span foreground='#444444'>▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐▐▐▐</span><span foreground='#444444'>▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐▐▐▐▐</span><span foreground='#444444'>▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐▐▐▐▐▐</span><span foreground='#444444'>▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐▐▐▐▐▐▐</span><span foreground='#444444'></span>"
+    ],
+    "on-scroll-up": "brightnessctl -d intel_backlight set +5%",
+    "on-scroll-down": "brightnessctl -d intel_backlight set 5%-"
+  },
+  "pulseaudio": {
+    "format": "Volume: {icon}",
+    "format-muted": "Volume: muted",
+    "format-bluetooth-muted": "Volume: muted",
+    "format-icons": {
+      "default": [
+        "<span foreground='#222AD9'></span><span foreground='#444444'>▐▐▐▐▐▐▐▐▐▐</span>",
+        "<span foreground='#222AD9'>▐</span><span foreground='#444444'>▐▐▐▐▐▐▐▐▐</span>",
+        "<span foreground='#222AD9'>▐▐</span><span foreground='#444444'>▐▐▐▐▐▐▐▐</span>",
+        "<span foreground='#222AD9'>▐▐▐</span><span foreground='#444444'>▐▐▐▐▐▐▐</span>",
+        "<span foreground='#222AD9'>▐▐▐▐</span><span foreground='#444444'>▐▐▐▐▐▐</span>",
+        "<span foreground='#222AD9'>▐▐▐▐▐</span><span foreground='#444444'>▐▐▐▐▐</span>",
+        "<span foreground='#222AD9'>▐▐▐▐▐▐</span><span foreground='#444444'>▐▐▐▐</span>",
+        "<span foreground='#222AD9'>▐▐▐▐▐▐▐</span><span foreground='#444444'>▐▐▐</span>",
+        "<span foreground='#222AD9'>▐▐▐▐▐▐▐▐</span><span foreground='#444444'>▐▐</span>",
+        "<span foreground='#222AD9'>▐▐▐▐▐▐▐▐▐</span><span foreground='#444444'>▐</span>",
+        "<span foreground='#222AD9'>▐▐▐▐▐▐▐▐▐▐</span><span foreground='#444444'></span>"
+      ]
+    },
+    "max-volume": 153,
+    "scroll-step": 5,
+    "on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle"
+  },
+  "battery": {
+    "bat": "BAT0",
+    "adapter": "AC0",
+    "interval": 10,
+    "format": "Battery: {icon}",
+    "format-charging": "Battery ▲ : {icon} {time}",
+    "format-discharging": "Battery ▼ : {icon} {time}",
+    "format-time": "{H:02}:{m}",
+    "format-icons": [
+      "<span foreground='#222AD9'></span><span foreground='#444444'>▐▐▐▐▐▐▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐</span><span foreground='#444444'>▐▐▐▐▐▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐</span><span foreground='#444444'>▐▐▐▐▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐</span><span foreground='#444444'>▐▐▐▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐</span><span foreground='#444444'>▐▐▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐▐</span><span foreground='#444444'>▐▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐▐▐</span><span foreground='#444444'>▐▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐▐▐▐</span><span foreground='#444444'>▐▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐▐▐▐▐</span><span foreground='#444444'>▐▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐▐▐▐▐▐</span><span foreground='#444444'>▐</span>",
+      "<span foreground='#222AD9'>▐▐▐▐▐▐▐▐▐▐</span><span foreground='#444444'></span>"
+    ]
+  },
+  "clock": {
+    "interval": 1,
+    "format": "{:%Y-%m-%d %H:%M:%S}",
+    "tooltip": false
+  }
+}

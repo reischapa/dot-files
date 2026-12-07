@@ -1,0 +1,32 @@
+* {
+    font-family: "Liberation Mono", monospace;
+    font-size: 8pt;
+    font-weight: normal;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: #222222;
+    color: #dfdfdf;
+    border-bottom: 2px solid #222222;
+}
+
+.modules-left {
+    margin-left: 12px;
+}
+
+.modules-right {
+    margin-right: 12px;
+}
+
+#workspaces button {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: #dfdfdf;
+    box-shadow: none;
+    text-shadow: none;
+}
