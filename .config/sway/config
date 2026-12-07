@@ -71,21 +71,24 @@ bindsym $mod+Shift+t exec swaymsg split v && $term
 
 bindsym $mod+w kill
 
-bindsym $mod+colon exec wmenu-run -l 8
-bindsym $mod+semicolon exec swaymsg split h && wmenu-run -l 8
-bindsym $mod+slash exec wmenu-window -l 8
+bindsym $mod+colon exec rofi -show run 
+bindsym $mod+semicolon exec rofi -show run 
+bindsym $mod+slash exec rofi -show window
 
-# Reload the configuration file
+bindsym $mod+q exec c-b
+bindsym $mod+Shift+q exec swaymsg split v && c-b 
+
+bindsym $mod+r fullscreen
+
 bindsym $mod+p reload
 
 bindsym $mod2+Tab workspace back_and_forth
 
-bindsym $mod+r fullscreen
-
 bindsym $mod+Shift+space floating toggle
 bindsym $mod+space focus mode_toggle
 
-# Move focus to the parent container
+bindsym $mod+z exec c-start-keepass
+
 bindsym $mod+c focus child 
 bindsym $mod+v focus parent
 
